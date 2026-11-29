@@ -83,6 +83,14 @@ PR 会走 squash merge 合并进 `main`，一个 PR 只做一件事。
 
 改 `SKILL.md` 的通用原则，或往 `references/` 增加分章文件并在 SKILL.md 的「分章指南」表里登记路径。写某一章时才需要加载的内容放 `references/`，每次都需要的原则留在 `SKILL.md`。
 
+## 请作者喝杯咖啡
+
+如果这套规则帮你少返工了一次，欢迎扫码打赏。金额随意，纯自愿，不打赏不影响任何功能。
+
+<p align="center">
+  <img src="assets/donate/wechat-pay.jpg" width="240" alt="微信收款码">
+</p>
+
 ## License
 
 MIT
