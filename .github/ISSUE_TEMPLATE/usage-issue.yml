@@ -1,0 +1,48 @@
+name: 安装或调用问题
+description: 装上了但没触发、触发了但没按规则执行、分章指南没被加载
+title: "[usage] "
+labels: bug
+body:
+  - type: input
+    id: client
+    attributes:
+      label: 客户端与版本
+      placeholder: Qoder Desktop / Claude Code ...
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: 安装方式
+      options:
+        - git clone 到 skills 目录
+        - Download ZIP 解压
+        - 其他方式
+    validations:
+      required: true
+  - type: textarea
+    id: phrase
+    attributes:
+      label: 你说的话
+      description: 原样粘贴触发用的那句话，以及当时的任务对象（哪个文件、哪一章）
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际行为
+      description: 助手做了什么。是否先给了候选文本再写入文件，是否加载了分章指南
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望行为
+      description: 按哪一条规则本应怎样
+    validations:
+      required: true
+  - type: textarea
+    id: tree
+    attributes:
+      label: 安装路径确认
+      description: 贴出 skills 目录下该文件夹的结构，确认 SKILL.md 与 references/ 在同名文件夹内而不是散在上级目录

@@ -1,0 +1,49 @@
+name: 规则异议或修改建议
+description: 某条写作规则在实际使用中不成立、与其他规则冲突，或表述无法执行
+title: "[rule] "
+labels: rule-review
+body:
+  - type: markdown
+    attributes:
+      label: 说明
+      value: |
+        请说明这条规则在什么场景下失效。只有对中文工科论文普遍成立的规则才会合入，只适用于你所在课题组或某个期刊的要求，请在 fork 里自用。
+  - type: input
+    id: location
+    attributes:
+      label: 涉及文件与位置
+      description: 例如 SKILL.md 通用原则 5，或 references/results.md 核查项 3
+      placeholder: references/method.md 核查项 1
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题是什么
+      description: 按现状执行会导致什么后果，或与哪一条规则冲突
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 出处证据
+      description: 哪次写作、哪条审稿意见、哪个期刊的作者须知暴露了这个问题。可粘贴原文
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议改法
+      description: 给出改后的完整句子，不要只写方向
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: 影响范围
+      options:
+        - 对中文工科期刊普遍成立
+        - 只对特定期刊或课题组成立
+        - 不确定
+    validations:
+      required: true
