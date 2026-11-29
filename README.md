@@ -1,6 +1,6 @@
 # engineering-paper-writing
 
-一个面向中文工科论文写作与审校的 Agent Skill。它把一套完整的写作规则装进 Qoder / Claude Code 等支持 [Agent Skills](https://agentskills.io) 格式的客户端：起草、改写、精简、核查章节时，助手按同一套标准工作，而不是每次靠你粘贴提示词。
+一个面向中文工科论文写作与审校的 Agent Skill。它把一套完整的写作规则装进 Qoder / Claude Code 等支持 [Agent Skills](https://agentskills.io) 格式的客户端：起草、修改、精简或凝练、核查章节时，该skills助手使AI按本套标准工作，而不是每次靠你粘贴提示词。
 
 规则核心：以你指定的最新源稿为唯一事实依据，全文围绕「研究问题—研究设计—证据—结论」组织，禁防御性写作，关键数字必须可回查。
 
