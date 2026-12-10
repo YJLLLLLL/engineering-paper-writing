@@ -1,11 +1,11 @@
 ---
 name: engineering-paper-writing
-description: Write, rewrite, condense, and audit Chinese engineering and technical journal, conference, and degree papers from the author's own manuscript, data, figures, code, and references. Use for 论文写作、章节起草与改写、正文精简、降 AI 腔、图文与数据一致性核查、投稿前通读, and for reviewer-style self-audit of 题目摘要、引言与相关工作、研究设计与方法、结果、结论、图表与参考文献格式. Facts come only from the sources the author supplies; missing items are marked 未提供 or 无法核验. Not used for Word/LaTeX typesetting of a finished manuscript or for post-decision correspondence to an editor.
+description: Write, rewrite, condense, and audit Chinese and English engineering and technical journal, conference, and degree papers from the author's own manuscript, data, figures, code, and references. Use for 论文写作、章节起草与改写、正文精简、降 AI 腔、图文与数据一致性核查、投稿前通读, and for reviewer-style self-audit of 题目摘要、引言与相关工作、研究设计与方法、结果、结论、图表与参考文献格式. Facts come only from the sources the author supplies; missing items are marked 未提供 or 无法核验. Not used for Word/LaTeX typesetting of a finished manuscript or for post-decision correspondence to an editor.
 ---
 
 # 工科论文写作与审校
 
-面向中文工科期刊、会议与学位论文的写作、改写、精简与审校。唯一事实依据是作者指定的最新源稿及其数据、图表、代码和文献；目标让每一节、每一段都承担明确的论证职责，并使所有关键数字可回查。
+面向中英文工科期刊、会议与学位论文的写作、改写、精简与审校。唯一事实依据是作者指定的最新源稿及其数据、图表、代码和文献；目标让每一节、每一段都承担明确的论证职责，并使所有关键数字可回查。分章指南中的句式模板保留英文原文，说明用中文，中英文稿件通用；投稿英文期刊时按目标期刊体例调整引用编号、章节称谓与大小写。
 
 ## 开工前定位五要素
 
