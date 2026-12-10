@@ -122,19 +122,9 @@ The following research questions are addressed.
 
 也可用 First / Second / Third 拆成平行条目。
 
-### 主动划定边界
+### 不写防御性内容
 
-把审稿人可能的质疑提前转成方法论立场，写明不做什么以及为什么。
-
-```
-The scope of this paper is limited to [X], while the expansion to [Y] constitutes the main
-direction for further research.
-```
-
-```
-Comparison with [other methods] is beyond the scope of this study, mainly because these
-methods lack a unified reference point, making an objective comparison infeasible.
-```
+引言不写「本文不做什么」和「为什么不做什么」，也不预先回应审稿人可能提出的质疑。研究范围在第 1 段以正面陈述给出即可，不必在缺口之后再补一段自辩。适用边界与失效条件留到讨论或结论陈述一次。
 
 ## 第 4 段 方法、insight 与贡献
 
@@ -169,17 +159,17 @@ this value becomes significantly larger.
 The main contributions of this paper are summarized as follows:
 1) We propose [scheme/algorithm] for [problem], which [key idea].
 2) We [formulate / derive a closed-form expression for / prove] [X], which [what it enables].
-3) Simulation results show [headline result], [significance].
+3) We validate [Method] on [datasets / scenarios] against [baselines].
 ```
 
 四条规则：
 
 - 2–4 条，每条是独立贡献，不是同一想法换说法。
-- 动词开头：We propose / formulate / derive / prove / show。
+- 动词开头：We propose / formulate / derive / prove / validate。
 - 每条在后文可验证，对应一个定理、一个算法或一张图表。撑不住的会被当成过度主张。
-- 末条通常是实验验证，有干净的代表性数字就量化它。
+- 末条通常是实验验证安排。
 
-不把常规推导步骤包装成独立贡献。每条贡献必须与第 2、3 段指出的问题一一对应。
+不把常规推导步骤包装成独立贡献。每条贡献必须与第 2、3 段指出的问题一一对应。贡献列表只写本文做了什么，不写结果数值，也不预告性能结论。
 
 ## 第 5 段 章节导览
 
@@ -220,3 +210,4 @@ Section V concludes the paper.
 8. 相邻段落之间是否有显式衔接手段。
 9. 术语是否与方法、实验、图表完全一致。
 10. 是否使用了 first / optimal / in all cases 之类未经证明的绝对表述。
+11. 是否出现「本文不做什么」「为什么不比较」这类预先自辩的表述。
